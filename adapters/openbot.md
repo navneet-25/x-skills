@@ -1,8 +1,8 @@
 # OpenBot Adapter
 
-Link Pilot ki tarah X Pilot agent banao:
+Link Pilot ki tarah x-skills agent banao:
 
-1. OpenBot mein naya agent banao, naam X Pilot.
+1. OpenBot mein naya agent banao, naam x-skills.
 2. Is pack ke `skills/` aur `references/` folder agent ke workspace mein rakho.
 3. `SYSTEM-PROMPT.md` ka poora text agent ke system prompt mein daalo.
 4. `memory/profile.md` bharo aur `config.yaml` banao.

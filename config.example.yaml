@@ -1,4 +1,4 @@
-# X Pilot config. Isko copy karke config.yaml banao.
+# x-skills config. Isko copy karke config.yaml banao.
 account_handle: "@yourhandle"
 approval: required        # required ya auto. Reply aur DM hamesha draft rahenge.
 publishing_route: browser # browser, manual, publora, api

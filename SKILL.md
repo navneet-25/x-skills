@@ -1,9 +1,9 @@
 ---
-name: x-pilot
+name: x-skills
 description: Run an X (Twitter) account day to day. Use when the user asks to manage X, write a tweet or thread, draft replies, plan X content, audit an X account or profile, scan a niche on X, or repurpose content into X posts. Drafts first, publishes only with approval unless config says auto.
 ---
 
-# X Pilot
+# x-skills
 
 Master skill. Kaam ke hisaab se neeche wali skill kholo aur usi ke steps chalao. Har skill se pehle `references/voice-rules.md` aur `references/operating-rules.md` padho. Profile `memory/profile.md` se aata hai, log `memory/log.md` mein jaata hai.
 

@@ -1,4 +1,4 @@
-# X Pilot
+# x-skills
 
 Ek portable X (Twitter) management setup. Ek hi pack teen jagah chalta hai:
 
@@ -6,7 +6,7 @@ Ek portable X (Twitter) management setup. Ek hi pack teen jagah chalta hai:
 2. OpenBot ke agent mein, Link Pilot ki tarah: skill files plus system prompt plus daily schedule.
 3. Claude Code ya Codex mein, skill folder ki tarah.
 
-Boss ko dena ho to poora folder ya `x-pilot.zip` bhej do. Isme kisi ka personal data, password, token ya account detail nahi hai. Har banda apna `memory/profile.md` bharta hai.
+Boss ko dena ho to poora folder ya `x-skills.zip` bhej do. Isme kisi ka personal data, password, token ya account detail nahi hai. Har banda apna `memory/profile.md` bharta hai.
 
 ## Pack mein kya hai
 
@@ -24,7 +24,7 @@ Boss ko dena ho to poora folder ya `x-pilot.zip` bhej do. Isme kisi ka personal 
 1. `memory/profile.md` bharo: handle, niche, audience, goal, voice.
 2. `config.yaml` banao `config.example.yaml` se. Publishing route chuno: `browser`, `publora`, `manual` ya `api`.
 3. Apne agent ko `SYSTEM-PROMPT.md` do aur `SKILL.md` padhne ko kaho.
-4. Pehla command: "X Pilot, aaj ka din chalao." Agent niche scan, ek post draft, reply targets aur kal ka plan dega. Post tabhi hoga jab tum haan bologe, jab tak tum config mein approval band na karo.
+4. Pehla command: "x-skills, aaj ka din chalao." Agent niche scan, ek post draft, reply targets aur kal ka plan dega. Post tabhi hoga jab tum haan bologe, jab tak tum config mein approval band na karo.
 
 ## Approval rule, saaf shabdon mein
 
