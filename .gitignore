@@ -1,0 +1,8 @@
+.env
+config.yaml
+memory/profile.md
+memory/story-bank.md
+memory/log.md
+memory/plan.md
+__pycache__/
+*.pyc
